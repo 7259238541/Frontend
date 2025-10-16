@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Event Registration Form</title>
+  </head>
+  <body>
+    <h1>Event Registration</h1>
+
+    <form action="/submit" method="POST">
+      <!-- 1️⃣ Text Input -->
+      <label for="eventname">Event Name:</label>
+      <input
+        type="text"
+        id="eventname"
+        name="eventname"
+        placeholder="Enter event name"
+      /><br /><br />
+
+      <!-- 2️⃣ Password Input -->
+      <label for="accesscode">Access Code:</label>
+      <input
+        type="password"
+        id="accesscode"
+        name="accesscode"
+        placeholder="Enter access code"
+      /><br /><br />
+
+      <!-- 3️⃣ Email Input -->
+      <label for="participantEmail">Participant Email:</label>
+      <input
+        type="email"
+        id="participantEmail"
+        name="participantEmail"
+        placeholder="you@example.com"
+      /><br /><br />
+
+      <!-- 4️⃣ Number Input -->
+      <label for="numGuests">Number of Guests:</label>
+      <input
+        type="number"
+        id="numGuests"
+        name="numGuests"
+        min="0"
+        max="10"
+      /><br /><br />
+
+      <!-- extra text input -->
+      <label for="organization">Organization / Group:</label>
+      <input
+        type="text"
+        id="organization"
+        name="organization"
+        placeholder="Your group or org"
+      /><br /><br />
+
+      <!-- 5️⃣ Radio Buttons -->
+      <label>Participation Type:</label><br />
+      <input type="radio" id="solo" name="participation" value="solo" />
+      <label for="solo">Solo</label>
+      <input type="radio" id="team" name="participation" value="team" />
+      <label for="team">Team</label><br /><br />
+
+      <!-- 6️⃣ Checkboxes -->
+      <label>Workshop Choices:</label><br />
+      <input type="checkbox" id="ws1" name="workshops" value="Workshop1" />
+      <label for="ws1">Workshop 1</label>
+      <input type="checkbox" id="ws2" name="workshops" value="Workshop2" />
+      <label for="ws2">Workshop 2</label>
+      <input type="checkbox" id="ws3" name="workshops" value="Workshop3" />
+      <label for="ws3">Workshop 3</label><br /><br />
+
+      <!-- 7️⃣ Dropdown -->
+      <label for="ticketType">Ticket Type:</label>
+      <select id="ticketType" name="ticketType">
+        <option value="standard">Standard</option>
+        <option value="vip">VIP</option>
+        <option value="student">Student</option></select
+      ><br /><br />
+
+      <!-- 8️⃣ Textarea -->
+      <label for="specialRequests">Special Requests / Remarks:</label><br />
+      <textarea
+        id="specialRequests"
+        name="specialRequests"
+        rows="4"
+        cols="30"
+        placeholder="Any requests or notes..."
+      ></textarea
+      ><br /><br />
+
+      <!-- 9️⃣ Date Input -->
+      <label for="eventDate">Event Date:</label>
+      <input type="date" id="eventDate" name="eventDate" /><br /><br />
+
+      <!-- 🔟 Time Input -->
+      <label for="startTime">Start Time:</label>
+      <input type="time" id="startTime" name="startTime" /><br /><br />
+
+      <!-- 1️⃣1️⃣ File Upload -->
+      <label for="profilePic">Upload Photo / ID:</label>
+      <input type="file" id="profilePic" name="profilePic" /><br /><br />
+
+      <!-- 1️⃣2️⃣ Range Slider -->
+      <label for="interestLevel">Interest Level (1-10):</label>
+      <input
+        type="range"
+        id="interestLevel"
+        name="interestLevel"
+        min="1"
+        max="10"
+      /><br /><br />
+
+      <!-- 1️⃣3️⃣ Color Picker -->
+      <label for="badgeColor">Badge Color Preference:</label>
+      <input type="color" id="badgeColor" name="badgeColor" /><br /><br />
+
+      <!-- 1️⃣4️⃣ Hidden Input -->
+      <input type="hidden" name="registrationId" value="EVT2025" />
+
+      <!-- 1️⃣5️⃣ URL Input -->
+      <label for="portfolio">Portfolio / Profile URL:</label>
+      <input
+        type="url"
+        id="portfolio"
+        name="portfolio"
+        placeholder="https://yourprofile.example.com"
+      /><br /><br />
+
+      <!-- 1️⃣6️⃣ Tel Input -->
+      <label for="phoneContact">Phone Contact:</label>
+      <input
+        type="tel"
+        id="phoneContact"
+        name="phoneContact"
+        placeholder="123-456-7890"
+      /><br /><br />
+
+      <!-- 1️⃣7️⃣ Search Input -->
+      <label for="searchEvent">Search Events:</label>
+      <input
+        type="search"
+        id="searchEvent"
+        name="searchEvent"
+        placeholder="Search event name..."
+      /><br /><br />
+
+      <!-- 1️⃣8️⃣ Submit Button -->
+      <input type="submit" value="Register" />
+
+      <!-- 1️⃣9️⃣ Reset Button -->
+      <input type="reset" value="Clear" />
+
+      <!-- 2️⃣0️⃣ Button -->
+      <button type="button" onclick="alert('Thanks for considering!')">
+        Click Here
+      </button>
+    </form>
+  </body>
+</html>
